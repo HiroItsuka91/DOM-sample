@@ -1,0 +1,40 @@
+body{
+    background:linear-gradient(to right,#9a031e,#fa9e48, #0f4c5c);
+    font-family: "Century Gothic", "Apple Gothic", AppleGothic, "URW Gothic", AvantGarde, sans-serif;
+    text-align:center;
+    padding:50px;
+}
+
+#container{
+    width:1000px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 15px rgba(0,0,0,.2);
+}
+
+.dom-example{
+    font-size:20px;
+    padding:10px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:8px;
+    color:#333;
+    background:white;
+}
+
+button{
+    margin:5px;
+    font-family: "Century Gothic", "Apple Gothic", AppleGothic, "URW Gothic", AvantGarde, sans-serif;    padding:10px 15px;
+    border:none;
+    background:royalblue;
+    color:white;
+    border-radius:15px;
+    cursor:pointer;
+    font-size:15px;
+}
+
+button:hover{
+    background:#003cb3;
+}

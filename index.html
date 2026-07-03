@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JavaScript DOM Access Methods</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div id="container">
+
+<h2>JavaScript DOM Access Methods</h2>
+
+<p id="message" class="dom-example">
+Message via ID
+</p>
+
+<p class="dom-example">
+Message via Class
+</p>
+
+<p class="dom-example">
+Message via Tag
+</p>
+
+<p name="special" class="dom-example">
+Message via Name
+</p>
+
+<button onclick="accessById()">getElementById()</button>
+
+<button onclick="accessByClass()">getElementsByClassName()</button>
+
+<button onclick="accessByTag()">getElementsByTagName()</button>
+
+<button onclick="accessByName()">getElementsByName()</button>
+
+<button onclick="resetDemo()">Reset</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
